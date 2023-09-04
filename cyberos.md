@@ -1,4 +1,4 @@
 # Generators
-## init
-## run_forever
-## reset
+## init()
+## run_forever()
+## reset()
