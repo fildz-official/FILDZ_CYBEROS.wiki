@@ -13,9 +13,6 @@
 ## ap_ch
 ## ch_reset
 ## ch_update
-
-# Functions
-## 
 # Events
 ## on_sta_active
 ## on_sta_up
@@ -29,4 +26,11 @@
 ## on_wlan_change
 ## on_ap_pixel
 # Generators
-## 
+## connect
+## disconnect
+## _event_sta_up
+## _event_sta_down
+## _event_ap_up
+## _event_ap_down
+## _event_ch_change
+## _push
