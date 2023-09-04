@@ -1,1 +1,9 @@
-Properties
+# Functions
+## _load_settings
+## _load_cyberwares
+# Events
+## on_save_settings
+## on_save_cyberwares
+# Generators
+## _event_save_cyberwares
+## _event_save_settings
