@@ -17,6 +17,16 @@
 # Functions
 ## 
 # Events
-## 
+## on_sta_active
+## on_sta_up
+## on_sta_down
+## on_sta_connected
+## on_sta_disconnected
+## on_ap_active
+## on_ap_up
+## on_ap_down
+## on_ch_change
+## on_wlan_change
+## on_ap_pixel
 # Generators
 ## 
