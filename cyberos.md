@@ -1,1 +1,4 @@
-Welcome to the FILDZ_CYBEROS wiki!
+# Generators
+## init
+## run_forever
+## reset
