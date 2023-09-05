@@ -1,6 +1,6 @@
 # Generators
 ## init()
-Initialize cyberos coslour 
+Initialize cyberos. 
 
 ## run_forever()  
 Run the asyncio event loop until stop() is called.
