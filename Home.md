@@ -5,8 +5,10 @@ You don't need to know much about Python for this tutorial, but we won't go into
 ***
 
 # REPL
-# Cyberware
+# CYBERWARE
 # Built-in Button
 # Built-in LED RGB
 # Built-in Piezo Buzzer
 # Networking
+# Pairing
+# API
